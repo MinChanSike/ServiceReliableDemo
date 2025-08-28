@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "ServiceURL": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:12345;http://localhost:12346"
+    }
+  }
+}

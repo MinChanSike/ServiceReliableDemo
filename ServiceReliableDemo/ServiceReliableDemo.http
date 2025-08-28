@@ -1,0 +1,53 @@
+@ServiceURL = http://localhost:52786
+
+
+POST {{ServiceURL}}/service-requests/12de066b-e73e-472a-9d7b-4a99c046cc02/update
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Updated Service Request",
+  "status": "In Progress"
+}
+
+###
+
+
+POST {{ServiceURL}}/service-requests/12de066b-e73e-472a-9d7b-4a99c046cc02/update
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "New Service Request Title",
+  "status": "Pending"
+}
+
+###
+
+
+POST {{ServiceURL}}/service-requests/12de066b-e73e-472a-9d7b-4a99c046cc02/update
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Another Service Request",
+  "status": "Completed"
+}
+
+###
+
+
+POST {{ServiceURL}}/service-requests/550e8400-e29b-41d4-a716-446655440001/update
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Partial Update - Only Title"
+}
+
+###
+
+
+POST {{ServiceURL}}/service-requests/550e8400-e29b-41d4-a716-446655440001/update
+Content-Type: application/json
+Accept: application/json
+{
+  "status": "Cancelled"
+}
+

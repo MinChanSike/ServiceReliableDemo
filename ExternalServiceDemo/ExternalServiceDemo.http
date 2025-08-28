@@ -1,0 +1,59 @@
+@ServiceURL = http://localhost:12346
+
+GET {{ServiceURL}}/ext-service/list
+Accept: application/json
+
+###
+
+
+POST {{ServiceURL}}/ext-service/12de066b-e73e-472a-9d7b-4a99c046cc02
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Updated Service Request",
+  "status": "In Progress"
+}
+
+###
+
+
+POST {{ServiceURL}}/ext-service/12de066b-e73e-472a-9d7b-4a99c046cc02
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "New Service Request Title",
+  "status": "Pending"
+}
+
+###
+
+
+POST {{ServiceURL}}/ext-service/550e8400-e29b-41d4-a716-446655440000
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Another Service Request",
+  "status": "Completed"
+}
+
+###
+
+
+POST {{ServiceURL}}/ext-service/550e8400-e29b-41d4-a716-446655440001
+Content-Type: application/json
+Accept: application/json
+{
+  "title": "Partial Update - Only Title"
+}
+
+###
+
+
+POST {{ServiceURL}}/ext-service/550e8400-e29b-41d4-a716-446655440002
+Content-Type: application/json
+Accept: application/json
+{
+  "status": "Cancelled"
+}
+
+
